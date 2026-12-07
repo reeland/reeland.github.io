@@ -1,0 +1,1 @@
+import{Qt as e,Zt as t,bt as n,xt as r}from"#entry";var i=t(async t=>{let i=n();if(i.initialized||await i.init(),i.isAuthenticated)return e(r(t.query.redirect))});export{i as default};
