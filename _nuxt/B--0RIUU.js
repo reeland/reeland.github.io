@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Sn as e,_n as t,bn as n,gn as r,nt as i,zn as a}from"#entry";var o={key:0,class:`flex justify-center`},s=e({__name:`LoadMore`,props:{loading:{type:Boolean},hasMore:{type:Boolean},label:{default:`Загрузить ещё`},loadingLabel:{default:`Загрузка…`}},emits:[`load`],setup(e,{emit:s}){let c=s;return(s,l)=>e.hasMore?(a(),t(`div`,o,[n(i,{label:e.loading?e.loadingLabel:e.label,variant:`secondary`,loading:e.loading,disabled:e.loading,onClick:l[0]||=e=>c(`load`)},null,8,[`label`,`loading`,`disabled`])])):r(``,!0)}});export{s as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Sn as e,_n as t,bn as n,ct as r,mn as i,nt as a,yr as o,zn as s}from"#entry";var c={class:`surface px-6 py-10 text-center rounded-sm`},l={class:`mt-3 text-sm`},u=e({__name:`ErrorState`,props:{message:{default:`Что-то пошло не так`}},emits:[`retry`],setup(e){return(u,d)=>(s(),t(`div`,c,[n(r,{name:`lucide:circle-alert`,class:`mx-auto h-8 w-8 text-danger`}),i(`p`,l,o(e.message),1),n(a,{label:`Повторить`,variant:`secondary`,class:`mt-4`,onClick:d[0]||=e=>u.$emit(`retry`)})]))}});export{u as t};
