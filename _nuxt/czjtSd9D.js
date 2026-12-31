@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{X as e,j as t,mr as n,pn as r}from"#entry";function i(e){return e==null}function a(e){return r(()=>!n(e)||!!t(e)?.closest(`form`))}var[o,s]=e(`FieldRoot`);export{a as n,i as r,o as t};

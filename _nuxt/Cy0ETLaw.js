@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bn as e,Cn as t,Un as n,_n as r,br as i,ct as a,gn as o,mn as s,xn as c}from"#entry";var l={class:`surface px-6 py-12 text-center rounded-sm`},u={class:`mt-3 text-sm font-medium`},d={key:0,class:`mt-1 text-xs text-muted`},f=t({__name:`EmptyState`,props:{icon:{default:`ph:empty`},title:{},description:{}},setup(t){return(f,p)=>(e(),r(`div`,l,[c(a,{name:t.icon,class:`mx-auto h-8 w-8 text-subtle`},null,8,[`name`]),s(`h3`,u,i(t.title),1),t.description?(e(),r(`p`,d,i(t.description),1)):o(``,!0),n(f.$slots,`default`)]))}});export{f as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Jt as e,mt as t,qt as n}from"#entry";var r=`reeland_settings`,i={preferredPlayer:void 0,commentsEnabled:!0},a=n(`settings`,()=>{let n=e(t(r,{...i},{deep:!0,initOnMounted:!0,mergeDefaults:!0,onError:e=>{}}));function a(e,t){n.value[e]=t}return{settings:n,update:a}});export{a as t};
